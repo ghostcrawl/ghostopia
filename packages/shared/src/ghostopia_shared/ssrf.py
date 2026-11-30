@@ -78,7 +78,7 @@ def _is_blocked_ip(ip: ipaddress.IPv4Address | ipaddress.IPv6Address) -> bool:
     link-local (169.254/16 incl. the 169.254.169.254 metadata endpoint, fe80::/10),
     reserved, multicast, and the unspecified address.
     """
-    # Normalize IPv4-mapped IPv6 (e.g. ::ffff:10.0.0.1) to its v4 form first.
+    # Normalize IPv4-mapped IPv6 (e.g. ::ffff:<internal host>) to its v4 form first.
     if isinstance(ip, ipaddress.IPv6Address) and ip.ipv4_mapped is not None:
         ip = ip.ipv4_mapped
     return (

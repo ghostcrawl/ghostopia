@@ -1270,7 +1270,7 @@ def create_live_app(
     gateway.register_control("ghost.spawn", _on_ghost_spawn)
     gateway.register_control("ghost.despawn", _on_ghost_despawn)
 
-    # GRAVEYARD BUILDER: the JWT-gated map.save/load/reset editor verbs. map.save
+    # LEGACY BUILDER: the JWT-gated map.save/load/reset editor verbs. map.save
     # validates the operator's edited map server-side (schema + bounds + catalog allowlist +
     # every section plot present + A* reachability), recomputes collision/A*, swaps the pool's
     # authoritative map atomically, and rebroadcasts world.snapshot so all clients + running
