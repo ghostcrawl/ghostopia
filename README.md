@@ -50,7 +50,7 @@ cd ghostopia
 cp .env.example .env
 ```
 
-Edit `.env` and set the three required values:
+Edit `.env` and set the three required values. No key yet? Get a free self-host key by email — no account — at [ghostcrawl.io/self-host](https://ghostcrawl.io/self-host), or sign up at [ghostcrawl.io](https://ghostcrawl.io) for cloud.
 
 ```dotenv
 GHOSTOPIA_GC_TOKEN=your-ghostcrawl-key
@@ -72,7 +72,7 @@ Copy [`.env.example`](.env.example) to `.env`. Only three variables are required
 
 | Variable | Required | Secret | What it is |
 | --- | --- | --- | --- |
-| `GHOSTOPIA_GC_TOKEN` | yes | **yes** | Your GhostCrawl key. Read server-side only; never sent to the browser. |
+| `GHOSTOPIA_GC_TOKEN` | yes | **yes** | Your GhostCrawl key. Get a free self-host key at [ghostcrawl.io/self-host](https://ghostcrawl.io/self-host). Read server-side only; never sent to the browser. |
 | `GHOSTOPIA_GC_BASE_URL` | yes | no | GhostCrawl endpoint: cloud `https://api.ghostcrawl.io`, or your self-host URL. |
 | `GHOSTOPIA_JWT_SECRET` | yes | **yes** | Long random string used to sign UI tokens. Generate with `openssl rand -hex 32`. |
 | `GHOSTOPIA_DB_PATH` | no | no | Where the local SQLite results database lives (default `ghostopia.sqlite`). |
@@ -105,7 +105,7 @@ For self-host, confirm the instance is healthy before starting ghostopia:
 curl -fsS http://localhost:47700/healthz
 ```
 
-See [`docs/selfhost.md`](docs/selfhost.md) for the full self-host walkthrough.
+No key yet? Get a free self-host key by email at [ghostcrawl.io/self-host](https://ghostcrawl.io/self-host), no account. See [`docs/selfhost.md`](docs/selfhost.md) for the full self-host walkthrough.
 
 ## Usage
 

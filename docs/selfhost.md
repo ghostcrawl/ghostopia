@@ -26,6 +26,8 @@ GHOSTOPIA_GC_BASE_URL=http://localhost:47700
 GHOSTOPIA_JWT_SECRET=              # openssl rand -hex 32
 ```
 
+No key yet? Get a free self-host key by email — no account — at [ghostcrawl.io/self-host](https://ghostcrawl.io/self-host).
+
 Use the actual host and port of your instance if it is not on the same machine. If the UI and API are served over HTTPS, use an `https://` base URL as well.
 
 ## 3. Run the app
