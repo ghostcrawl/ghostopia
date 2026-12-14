@@ -31,7 +31,7 @@ Run it (bound to LOOPBACK — single-operator, local-first)::
         --factory --host 127.0.0.1 --port 8000
 
 Reach it from ANOTHER device WITHOUT exposing an unauthenticated token-mint: prefer an SSH/
-Cloudflare tunnel (the request then terminates on loopback and mints normally). If you must bind
+local tunnel endpoint (the request then terminates on loopback and mints normally). If you must bind
 to a LAN/all-interfaces address, the ``/token`` mint refuses non-loopback callers unless they
 present ``GHOSTOPIA_BOOTSTRAP_TOKEN`` via the ``X-Operator-Bootstrap`` header — set that env and
 have the remote device send it. Binding ``--host 0.0.0.0`` WITHOUT a bootstrap token would let

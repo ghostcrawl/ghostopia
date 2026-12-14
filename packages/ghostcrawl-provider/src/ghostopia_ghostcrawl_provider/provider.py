@@ -210,7 +210,7 @@ class ProviderCallError(Exception):
 def _normalize_frame_ref(ref: str, frame_base_url: str | None) -> str:
     """Pass absolute/data URIs through; prefix a relative ref with the target base URL.
 
-    Frame refs are OPAQUE strings (``GHOSTCRAWL_INTEGRATION.md``). One that is already
+    Frame refs are OPAQUE strings (see the integration guide). One that is already
     ``http(s):``/``data:`` renders as-is; an opaque/relative ref is prefixed with the
     target's frame base URL so the client just draws it.
     """

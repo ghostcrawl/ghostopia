@@ -236,7 +236,7 @@
     },
     "ErrorEvent": {
       "additionalProperties": false,
-      "description": "A mapped SDK error surfaced to the world (GHOSTCRAWL_INTEGRATION error map).",
+      "description": "A mapped SDK error surfaced to the world (integration-guide error map).",
       "properties": {
         "code": {
           "title": "Code",

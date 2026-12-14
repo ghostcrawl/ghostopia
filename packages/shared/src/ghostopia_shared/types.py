@@ -157,7 +157,7 @@ class BrowserEvent(BaseModel):
 
 
 class ErrorEvent(BaseModel):
-    """A mapped SDK error surfaced to the world (GHOSTCRAWL_INTEGRATION error map)."""
+    """A mapped SDK error surfaced to the world (integration-guide error map)."""
 
     model_config = ConfigDict(extra="forbid")
 

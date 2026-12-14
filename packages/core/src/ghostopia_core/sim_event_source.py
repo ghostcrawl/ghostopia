@@ -8,7 +8,7 @@ LIFECYCLE bracket events the coarse FSM needs (``task.assigned`` → ``ghost.wal
 ``ghost.arrived`` … ``ghost.returning_home`` → ``ghost.arrived``) around the WORK-phase events
 the mounted behavior itself emits through ``ctx.emit`` (``browser.session_opened`` /
 ``browser.navigate``/``result.scraped``/``task.completed``). The behavior does the real
-work (navigate/read/extract over the fake browser); the source only simulates the passage of
+work (navigate/read/extract over the simulated browser); the source only simulates the passage of
 time (walk completion/arrival) so the transitions are VISIBLE.
 
 Dual control (Design A): a TASKED ghost runs a work behavior

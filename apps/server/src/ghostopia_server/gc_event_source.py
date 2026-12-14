@@ -1152,7 +1152,7 @@ def create_live_app(
         # immediately; disabling removes it (it stops on the next despawn/teardown). The verb
         # NEVER lets an exception escape the WS receive loop (a bad toggle must not tear the
         # socket down). Only a KNOWN advanced department id is honored — an arbitrary id is
-        # ignored so the safe keyless default can never be bypassed with a spoofed toggle.
+        # ignored so the safe keyless default can never be overridden by a spoofed toggle.
         with contextlib.suppress(Exception):
             payload = env.payload if isinstance(env.payload, dict) else {}
             section_id = str(payload.get("id", ""))
@@ -1177,7 +1177,7 @@ def create_live_app(
             # re-run so an enabled dept begins immediately (idempotent per id; a disabled dept
             # is despawned on the next explicit stop/idle-teardown). : re-materialize
             # under the SAME lock start/stop use (so it can never interleave a concurrent
-            # start/resume and defeat the singleton guard), and STOP the prior relay before a
+            # start/resume and sidestep the singleton guard), and STOP the prior relay before a
             # new _run_workforce_body stashes a fresh one — otherwise the old relay's
             # ``_baton_sustainer`` keeps looping and dispatching unique ``stage-*`` ghosts,
             # orphaning one sustainer per advanced toggle for the life of the process.

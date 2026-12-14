@@ -17,7 +17,7 @@ through :func:`~ghostopia_server.gc_event_source.run_real_task`.
 Security: targets are SSRF-validated before dispatch ; a scout's discovered
 urls (``task.spawned``) are re-validated on their own dispatch; the Anthropic/GhostCrawl keys
 never cross the WS — the form sends MODE/section NAMES + urls only . The queue is
-the SINGLE choke point — no per-ghost ad-hoc SDK call bypasses it (governor safety).
+the SINGLE choke point — no per-ghost ad-hoc SDK call skips it (governor safety).
 """
 
 from __future__ import annotations
@@ -404,7 +404,7 @@ class Orchestrator:
         bounded :class:`~ghostopia_orchestration.WorkQueue` over the SAME dispatch — each task
         runs on the selected brain through :func:`run_real_task` (SSRF-revalidated, section
         role composed, one normalized stream), so the management surface never opens an ad-hoc
-        SDK session or bypasses the queue."""
+        SDK session or skips the queue."""
         return self._make_dispatch()
 
     def _make_dispatch(self) -> Any:
@@ -443,7 +443,7 @@ class Orchestrator:
             # dispatch fallback: a task that carries no url of its own scrapes the
             # department's own target_url. When the url is SOURCED FROM THE SECTION (the task
             # carried none) it MUST pass the SAME SSRF gate before any session opens — a
-            # section-supplied target is a fetch target too (/02; never bypass).
+            # section-supplied target is a fetch target too; never skipped.
             task_url = task.target.get("url") or task.params.get("url") or ""
             section_url = section.defn.target_url if section else None
             url = task_url or section_url or ""

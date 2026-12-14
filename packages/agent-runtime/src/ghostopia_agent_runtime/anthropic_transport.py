@@ -13,7 +13,7 @@ GhostCrawl key,BRIEF) and is never logged.
   output) and return the raw structured object (used by ``author_task`` to emit a TaskSpec).
 
 Both return RAW data — the caller decode-validates it (never eval'd). The transport is
-injectable so tests use a scripted fake and never touch the network.
+injectable so tests use a scripted stand-in and never touch the network.
 """
 
 from __future__ import annotations
