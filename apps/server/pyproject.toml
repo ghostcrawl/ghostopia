@@ -8,7 +8,7 @@ requires-python = ">=3.12"
 # with no monorepo sibling (no sdks/python path). The server is the ONLY place the SDK + any
 # credential lives (the TS frontend never imports it).
 dependencies = [
-  "ghostcrawl==2.4.2",
+  "ghostcrawl==2.4.3",
   "ghostopia-shared",
   "ghostopia-core",
   "ghostopia-ghost-runtime",

@@ -7,7 +7,7 @@ requires-python = ">=3.12"
 # Imports the public GhostCrawl SDK from PyPI (pinned to 2.4.2).
 # from ghostopia-browser-provider, and returns the shared Pydantic models.
 dependencies = [
-  "ghostcrawl==2.4.2",
+  "ghostcrawl==2.4.3",
   "ghostopia-browser-provider",
   "ghostopia-shared",
   # The ONE non-SDK path (D10.3): the thin Python CDP-WebSocket transport that drives
