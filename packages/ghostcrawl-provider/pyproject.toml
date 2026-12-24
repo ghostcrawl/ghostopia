@@ -4,7 +4,7 @@ version = "0.0.0"
 description = "The ONLY package that imports the ghostcrawl Python SDK: GhostCrawlProvider (the concrete BrowserProvider over the SDK) + the D2 dual-target registry + the SDK error -> ghostopia event map. The full-primitive surface + CDP-WS relay extend this same provider in ."
 requires-python = ">=3.12"
 # This is the sole SDK-importing package (D10.3): it depends on the editable
-# Imports the public GhostCrawl SDK from PyPI (pinned to 2.4.2).
+# Imports the public GhostCrawl SDK from PyPI (pinned to 2.4.3).
 # from ghostopia-browser-provider, and returns the shared Pydantic models.
 dependencies = [
   "ghostcrawl==2.4.3",
