@@ -168,7 +168,7 @@ wheels = [
 
 [[package]]
 name = "ghostcrawl"
-version = "2.4.3"
+version = "2.4.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx" },
@@ -180,9 +180,9 @@ dependencies = [
     { name = "microsoft-kiota-serialization-text" },
     { name = "typer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/86/80/5de06a039e107cc528a1e3e46d7c00be28e8c53160b44024242c10b4d7e5/ghostcrawl-2.4.3.tar.gz", hash = "sha256:3b492767e922cdd5f73fd74065c5da50f81affdb277aa13e3ca8db8171246a85", size = 219421, upload-time = "2026-12-24T00:14:08.333Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f2/95/8b4a9f6494ece76e5092021d4ea1749dc40ee07b0e18b8ba8aff433ffed5/ghostcrawl-2.4.4.tar.gz", hash = "sha256:eb72f64541e6bb8da1a29cea0e354809862226860f823f9b22a62da14c2dd7f2", size = 219808, upload-time = "2026-12-26T04:15:31.424Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/82/46/af29f2b418e5979a3dbf8c7577d45bbe2df464c4cb0e6a9928475827b074/ghostcrawl-2.4.3-py3-none-any.whl", hash = "sha256:726a03e251dc1644de38e6592a8fad5629612c150d1f79c23770d3450fb60548", size = 757081, upload-time = "2026-12-24T00:14:06.628Z" },
+    { url = "https://files.pythonhosted.org/packages/9b/cb/e52f2118aee56d17b04305b827826d366a526f28463ba7ff0c84dad9114c/ghostcrawl-2.4.4-py3-none-any.whl", hash = "sha256:fce5895a23bd790677f60473787dfe641c4e719a909b2c4a6f5619a19e51cbbc", size = 757392, upload-time = "2026-12-26T04:15:29.898Z" },
 ]
 
 [[package]]
@@ -204,7 +204,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "ghostcrawl", specifier = "==2.4.3" }]
+requires-dist = [{ name = "ghostcrawl", specifier = "==2.4.4" }]
 
 [package.metadata.requires-dev]
 dev = [
@@ -371,7 +371,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "ghostcrawl", specifier = "==2.4.3" },
+    { name = "ghostcrawl", specifier = "==2.4.4" },
     { name = "ghostopia-browser-provider", editable = "packages/browser-provider" },
     { name = "ghostopia-shared", editable = "packages/shared" },
     { name = "websockets", specifier = ">=17,<18" },
@@ -442,7 +442,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "fastapi" },
-    { name = "ghostcrawl", specifier = "==2.4.3" },
+    { name = "ghostcrawl", specifier = "==2.4.4" },
     { name = "ghostopia-agent-runtime", editable = "packages/agent-runtime" },
     { name = "ghostopia-behavior-executor", editable = "packages/behavior-executor" },
     { name = "ghostopia-behaviors", editable = "packages/behaviors" },
